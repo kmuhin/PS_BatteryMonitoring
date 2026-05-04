@@ -1,1 +1,1 @@
-powershell %~dpn0.ps1
+powershell.exe -noprofile -executionpolicy bypass -file %~dpn0.ps1
